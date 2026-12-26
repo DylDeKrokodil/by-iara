@@ -83,7 +83,7 @@ class ReservationEmailService(
                                 content = ReservationIcsBuilder.buildAppointment(
                                     reservation,
                                     OffsetDateTime.now(),
-                                    businessAddress,
+                                    businessMapAddress,
                                     businessEmail,
                                 ).toByteArray(Charsets.UTF_8),
                             ),
@@ -115,7 +115,7 @@ class ReservationEmailService(
                             content = ReservationIcsBuilder.buildAppointment(
                                 updated,
                                 OffsetDateTime.now(),
-                                businessAddress,
+                                businessMapAddress,
                                 businessEmail,
                             ).toByteArray(Charsets.UTF_8),
                         ),

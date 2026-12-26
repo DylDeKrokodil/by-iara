@@ -247,7 +247,7 @@ class ReservationEmailServiceTests {
         assertTrue(unfoldedCalendar.contains("ORGANIZER:mailto:info@iaragouveia.com"))
         assertTrue(unfoldedCalendar.contains("ATTENDEE;ROLE=REQ-PARTICIPANT;RSVP=FALSE:mailto:ana@example.com"))
         assertTrue(
-            unfoldedCalendar.contains("LOCATION:Rua Vila do Seixal 5\\, 1.º direito\\,"),
+            unfoldedCalendar.contains("LOCATION:Rua Vila do Seixal 5\\, 2810-141 Almada\\,"),
             unfoldedCalendar,
         )
     }
